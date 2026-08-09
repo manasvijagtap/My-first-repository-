@@ -1,4 +1,4 @@
 # My-first-repository-
-<title> Hello World
-This is my first repo</title>
+Hello World
+<br>This is my first repo</br>
 <br> By Manasvi </br>
